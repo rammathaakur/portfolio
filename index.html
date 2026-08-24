@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rama Thakur — Full-Stack Software Engineer</title>
+<meta name="description" content="Rama Thakur (RT) — Full-Stack Software Engineer building multi-country platforms, e-commerce systems, and payment infrastructure. React, Next.js, Node.js, PostgreSQL, AWS." />
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-theme="dark">
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">RT<span class="dot">.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" aria-pressed="false">
+          <span class="theme-toggle-track">
+            <span class="theme-toggle-thumb"></span>
+          </span>
+          <span class="theme-toggle-label" id="themeLabel">dark</span>
+        </button>
+        <button class="nav-burger" id="navBurger" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero-network" id="heroNetwork" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow reveal">Full-Stack Software Engineer · Indore, India</p>
+      <h1 class="hero-title reveal">
+        I ship platforms that hold up<br>
+        across <span class="hero-accent">countries</span>, <span class="hero-accent">carts</span> &amp; <span class="hero-accent">checkouts</span>.
+      </h1>
+      <p class="hero-sub reveal">
+        Rama Thakur (RT) — ~4–5 years building production MERN &amp; Next.js systems: a
+        visa/passport platform live in 25+ countries, cross-border e-commerce for the
+        German market, and payment flows people actually complete.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#work" class="btn btn-primary">See the work</a>
+        <a href="mailto:rammathaakur@gmail.com" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="stat-bar reveal">
+      <div class="stat">
+        <span class="stat-num" data-count="25" data-suffix="+">0</span>
+        <span class="stat-label">countries unified<br>onto one platform</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num" data-count="1000" data-suffix="+">0</span>
+        <span class="stat-label">daily users on<br>the admin portal</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num" data-count="2600" data-suffix="+">0</span>
+        <span class="stat-label">products managed<br>in production</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num" data-count="6">0</span>
+        <span class="stat-label">shipped platforms,<br>solo &amp; team-built</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK ===== -->
+  <section class="work" id="work">
+    <div class="section-head reveal">
+      <p class="eyebrow">Selected work</p>
+      <h2>Systems in production, not just repos.</h2>
+      <p class="section-sub">Each card below is a real engagement — role scope called out honestly, because "full-stack" and "frontend" aren't interchangeable.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <!-- eTravel Hub -->
+      <article class="card card-feature reveal">
+        <div class="card-top">
+          <span class="badge badge-live">● LIVE — 25+ countries</span>
+          <span class="card-dates">Mar 2024 – Feb 2026</span>
+        </div>
+        <h3>eTravel Hub</h3>
+        <p class="card-role">Multi-country visa &amp; passport platform · Led Admin Portal solo</p>
+        <p class="card-desc">
+          Migrated 25+ separate country sites off a legacy PHP system onto a single
+          config-driven Node.js backend with a JSON-based rendering engine — one
+          onboarding format serving every country, cutting server costs and running
+          at ~1,000 daily users. Also built the Next.js customer-facing multi-step
+          application flow and its Stripe Payment Elements checkout, used by 100+
+          people completing payments daily.
+        </p>
+        <div class="card-tags">
+          <span>Node.js</span><span>Next.js</span><span>Stripe</span><span>PostgreSQL</span><span>AWS</span>
+        </div>
+        <p class="card-highlight">↳ Idempotency-key middleware on payment retries — the piece I'd defend in any code review.</p>
+      </article>
+
+      <!-- Pizzarally -->
+      <article class="card reveal">
+        <div class="card-top">
+          <span class="badge badge-building">● BUILDING</span>
+          <span class="card-dates">Mar 2026 – Present</span>
+        </div>
+        <h3>Pizzarally</h3>
+        <p class="card-role">Full-stack food ordering platform · German market</p>
+        <p class="card-desc">
+          Loyalty engine (1pt/€1, 100pts = €5 off), Stripe/PayPal checkout, BullMQ
+          job queues and Redis caching for order throughput. Shipped an AI order
+          assistant on the Claude API that turns "no dairy, under €15, deliver to
+          my PLZ" into a validated cart — cutting custom-order time from 3.5 min
+          to under 20 sec and lifting AOV 14% through contextual upselling.
+        </p>
+        <div class="card-tags">
+          <span>Next.js</span><span>Prisma</span><span>BullMQ</span><span>Redis</span><span>Claude API</span><span>Zustand</span>
+        </div>
+      </article>
+
+      <!-- BazaarB2B -->
+      <article class="card reveal">
+        <div class="card-top">
+          <span class="badge badge-live">● LIVE — bazaarb2b.de</span>
+          <span class="card-dates">Aug 2023 – Feb 2024</span>
+        </div>
+        <h3>BazaarB2B</h3>
+        <p class="card-role">B2B wholesale food marketplace · Web (frontend) + Mobile (full-stack)</p>
+        <p class="card-desc">
+          Web platform for German wholesale buyers with RBAC, German/English
+          localization, commission tracking and analytics dashboards — frontend
+          build. Paired it with a React Native mobile app sharing the same
+          Node/Express API, built end-to-end. Now running 2,600+ products and
+          1,600+ orders processed.
+        </p>
+        <div class="card-tags">
+          <span>Next.js</span><span>React Native</span><span>Node.js</span><span>Sequelize</span>
+        </div>
+      </article>
+
+      <!-- BLAD -->
+      <article class="card reveal">
+        <div class="card-top">
+          <span class="badge badge-live">● LIVE — blad.world</span>
+          <span class="card-dates">Nov 2021 – Jan 2022</span>
+        </div>
+        <h3>BLAD</h3>
+        <p class="card-role">B2B/B2C precision-instruments e-commerce · Frontend</p>
+        <p class="card-desc">
+          Storefront for international buyers of premium nail, podiatry and
+          precision instruments — multilingual catalog, multi-currency pricing,
+          country-specific VAT engine, Stripe payments and a one-page checkout,
+          against a Node/Express + PostgreSQL backend and a separate admin portal.
+        </p>
+        <div class="card-tags">
+          <span>Next.js</span><span>React</span><span>Stripe</span><span>i18n</span>
+        </div>
+      </article>
+
+      <!-- MediaPad -->
+      <article class="card reveal">
+        <div class="card-top">
+          <span class="badge badge-shipped">● SHIPPED</span>
+          <span class="card-dates">Feb 2022 – Jul 2023</span>
+        </div>
+        <h3>MediaPad</h3>
+        <p class="card-role">Multi-tenant digital publishing platform · Full-stack</p>
+        <p class="card-desc">
+          Multilingual content distribution platform serving multiple tenants
+          from one codebase. Worked both frontend and backend, and mentored
+          other engineers on the project over its 18-month build.
+        </p>
+        <div class="card-tags">
+          <span>React</span><span>Node.js</span><span>MongoDB</span><span>Multi-tenant</span>
+        </div>
+      </article>
+
+      <!-- Pharma platform -->
+      <article class="card reveal">
+        <div class="card-top">
+          <span class="badge badge-building">● ONGOING</span>
+          <span class="card-dates">Dec 2023 – May 2026</span>
+        </div>
+        <h3>B2B Pharmaceutical Distribution Platform</h3>
+        <p class="card-role">Freelance engagement · Parallel to full-time role</p>
+        <p class="card-desc">
+          Long-running freelance client project run alongside full-time
+          employment — distribution-side ordering and fulfillment tooling
+          for a pharmaceutical B2B client.
+        </p>
+        <div class="card-tags">
+          <span>Node.js</span><span>React</span><span>PostgreSQL</span>
+        </div>
+      </article>
+
+      <!-- HiringRada -->
+      <article class="card card-side reveal">
+        <div class="card-top">
+          <span class="badge badge-building">● SIDE PROJECT</span>
+          <span class="card-dates">In progress</span>
+        </div>
+        <h3>HiringRada</h3>
+        <p class="card-role">Self-initiated job aggregator</p>
+        <p class="card-desc">
+          Built out of my own job search: aggregates listings across platforms
+          and links straight to each posting's official application page by
+          filter, instead of making you re-check five sites a day.
+        </p>
+        <div class="card-tags">
+          <span>Next.js</span><span>Node.js</span><span>Personal</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== STACK ===== -->
+  <section class="stack" id="stack">
+    <div class="section-head reveal">
+      <p class="eyebrow">Toolbox</p>
+      <h2>What I actually reach for.</h2>
+    </div>
+
+    <div class="stack-grid">
+      <div class="stack-col reveal">
+        <h4>Frontend</h4>
+        <ul>
+          <li>React</li><li>Next.js</li><li>React Native</li><li>TypeScript</li><li>Zustand</li>
+        </ul>
+      </div>
+      <div class="stack-col reveal">
+        <h4>Backend</h4>
+        <ul>
+          <li>Node.js / Express</li><li>Prisma ORM</li><li>BullMQ</li><li>REST APIs</li><li>PHP (working knowledge)</li>
+        </ul>
+      </div>
+      <div class="stack-col reveal">
+        <h4>Data &amp; Infra</h4>
+        <ul>
+          <li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>Docker</li><li>AWS</li>
+        </ul>
+      </div>
+      <div class="stack-col reveal">
+        <h4>Delivery</h4>
+        <ul>
+          <li>CI/CD pipelines</li><li>Stripe / PayPal</li><li>Claude API</li><li>Sequelize</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="experience" id="experience">
+    <div class="section-head reveal">
+      <p class="eyebrow">Experience</p>
+      <h2>Where the work happens.</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <h3>Full Stack Software Engineer</h3>
+          <p class="timeline-org">Cyber Infrastructure (P) Ltd (CIS) · Indore, MP</p>
+          <p class="timeline-desc">
+            ~4–5 years across the projects above — MERN and Next.js platforms
+            spanning international e-commerce, payments and multi-tenant
+            publishing — running a freelance track in parallel.
+          </p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <h3>B.E., Computer Science Engineering</h3>
+          <p class="timeline-org">RGPV University · Indore, MP · 2016–2020</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="contact-inner reveal">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Building something that needs to<br>work in more than one country?</h2>
+      <div class="contact-links">
+        <a href="mailto:rammathaakur@gmail.com" class="contact-link">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">rammathaakur@gmail.com</span>
+        </a>
+        <a href="tel:+919340029693" class="contact-link">
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">+91 93400 29693</span>
+        </a>
+        <a href="https://www.linkedin.com/in/rama-thakur-dev/" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">rama-thakur-dev</span>
+        </a>
+        <a href="https://github.com/Ramathakur" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">Ramathakur</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Rama Thakur. Built with plain HTML/CSS/JS — deployed straight to S3.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
